@@ -67,7 +67,7 @@ pub struct ExternalNotInSameRouteRelation {
 pub enum ExternalRelation {
     InSameRoute(ExternalInSameRouteRelation),
     NotInSameRoute(ExternalNotInSameRouteRelation),
-    InSequence(ExternalInDirectSequenceRelation),
+    InSequence(ExternalInSequenceRelation),
     InDirectSequence(ExternalInDirectSequenceRelation),
 }
 
